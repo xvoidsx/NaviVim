@@ -1,6 +1,6 @@
 -- Navi options: migrated from ~/.vimrc + IDE-sane defaults.
 -- Original vimrc preserved: number, mouse=a, hlsearch, incsearch,
--- wrap, autoindent, cursorline, cursorlineopt=number, filetype indent on, syntax enable.
+-- wrap, breakindent (+shift:2), autoindent, cursorline, cursorlineopt=number, filetype indent on, syntax enable.
 
 local opt = vim.opt
 local g = vim.g
@@ -14,6 +14,8 @@ opt.mouse = "a"
 opt.hlsearch = true
 opt.incsearch = true
 opt.wrap = true
+opt.breakindent = true
+opt.breakindentopt = "shift:2"
 opt.autoindent = true
 opt.cursorline = true
 opt.cursorlineopt = "number"
